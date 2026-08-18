@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_reg_backward_selection",
+  "source_file": "Student_Result.sas",
+  "source_blob_sha": "f14da4dfc3c0710c6ee42939e92e26398f7f46cd",
+  "source_commit": "73a8befa7a65f8a529df701a24755db7deb84abf",
+  "notes": "First PROC REG step from the author's script (backward-selection model of FinalExamMarks on MidTermTest/Login/DiscussionMarks/OnTimeSubmission/AbsenceDays), byte-identical model statement and options. Original read edu-data-2019-5.csv via a hardcoded absolute infile path; swapped to an inline datalines block using the first 25 real (anonymized, numeric) rows of the repo's own edu-data-2019-5.csv so the shipped script-only runner can reproduce it without uploading a data file. Input statement (including the unformatted, non-$ Subject variable) left exactly as the author wrote it."
+}

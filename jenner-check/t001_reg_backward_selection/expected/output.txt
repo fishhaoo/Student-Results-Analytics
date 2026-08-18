@@ -1,0 +1,32 @@
+                                           Edu data: using backward selection
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: FinalExamMarks                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3     10580.26497   3526.75499    108.23    <.0001
+Error                  21       684.29061     32.58527                    
+Corrected Total        24     11264.55558                                 
+
+Root MSE           5.70835    R-Square            0.9393
+Dependent Mean      64.44920    Adj R-Sq            0.9306
+Coeff Var          8.85713
+
+                          Parameter Estimates                          
+
+Variable               DF  Estimate  Standard Error   t Value  Pr > |t|
+---------------  --------  --------  --------------  --------  --------
+Intercept               1  23.53758         4.52826      5.20    <.0001
+MidTermTest             1   0.23601         0.06640      3.55    0.0019
+DiscussionMarks         1   0.60476         0.05301     11.41    <.0001
+AbsenceDays             1  -8.06597         2.53247     -3.19    0.0045
+
+               Summary of Backward Elimination                
+
+    Step  Variable Entered/Removed  Variable            Pr > F
+--------  ------------------------  ----------------  --------
+       1  Removed                   ontimesubmission    0.5843
+       2  Removed                   login               0.2082
+
