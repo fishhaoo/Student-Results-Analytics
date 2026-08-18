@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T05:10:00Z",
+  "_captured_run_id": "r_c4857ffdf74e451eb9328795834b8e6d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote edudata (25 rows, 9 columns).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: Read 25 rows from DATALINES."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "The UNIVARIATE Procedure",
+    "Moments",
+    "Quantiles"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

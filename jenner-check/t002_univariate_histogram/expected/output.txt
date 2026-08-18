@@ -1,0 +1,56 @@
+                                                The UNIVARIATE Procedure
+                                               Variable:  FinalExamMarks
+
+                                                        Moments
+
+N                                 25    Sum Weights                       25
+Mean                       64.449200    Sum Observations         1611.230000
+Std Deviation              21.664637    Variance                  469.356483
+Skewness                   -0.019710    Kurtosis                   -1.106296
+Uncorrected SS         115107.040100    Corrected SS            11264.555584
+Coeff Variation            33.615059    Std Error Mean              4.332927
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      64.449200  Std Deviation   21.664637
+Median    64.260000  Variance       469.356483
+Mode      70.660000  Range           70.620000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      27.750000
+1%          27.750000
+5%          30.350000
+10%         33.150000
+25% Q1      50.520000
+50% Median  64.260000
+75% Q3      81.950000
+90%         92.930000
+95%         95.730000
+99%         98.370000
+100% Max    98.370000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+27.750000        18  92.700000        12
+30.350000         4  92.720000         5
+33.150000         8  92.930000        22
+39.230000        17  95.730000         7
+42.060000        16  98.370000        19
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.87429    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+
